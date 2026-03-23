@@ -50,6 +50,7 @@ public class OrderDetailServlet extends HttpServlet {
         }
         
         if (foundOrder == null) {
+            resp.setStatus(HttpServletResponse.SC_NOT_FOUND);
             resp.getWriter().println("Error: order not found");
             return;
         }
